@@ -52,9 +52,51 @@ const Footer = () => {
                 </span>
                 <span>Solo mayores de edad</span>
               </div>
-              <p className="text-xs text-muted-foreground">
+              <p className="text-xs text-muted-foreground mb-3">
                 Si crees que tienes problemas con el juego, busca ayuda profesional.
               </p>
+              <div className="space-y-2">
+                <a 
+                  href="https://www.coljuegos.gov.co/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="block text-xs text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Coljuegos
+                </a>
+                <a 
+                  href="https://www.gamblingtherapy.org/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="block text-xs text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Gambling Therapy
+                </a>
+                <a 
+                  href="https://www.begambleaware.org/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="block text-xs text-muted-foreground hover:text-primary transition-colors"
+                >
+                  BeGambleAware
+                </a>
+                <a 
+                  href="https://www.fejar.org/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="block text-xs text-muted-foreground hover:text-primary transition-colors"
+                >
+                  FEJAR
+                </a>
+                <a 
+                  href="https://www.jugadoresanonimos.org/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="block text-xs text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Jugadores Anónimos
+                </a>
+              </div>
             </div>
           </div>
         </div>
