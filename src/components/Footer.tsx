@@ -118,10 +118,26 @@ const Footer = () => {
                 © {new Date().getFullYear()} CasinoCO. Todos los derechos reservados.
               </p>
               
-              <div className="flex items-center gap-4 text-xs text-muted-foreground">
-                <span>Regulado por Coljuegos</span>
+              <div className="flex flex-wrap items-center justify-center gap-2 text-xs text-muted-foreground">
+                <a href="https://www.coljuegos.gov.co/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  Coljuegos
+                </a>
                 <span>•</span>
-                <span>Juego Responsable</span>
+                <a href="https://www.gamblingtherapy.org/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  Gambling Therapy
+                </a>
+                <span>•</span>
+                <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  BeGambleAware
+                </a>
+                <span>•</span>
+                <a href="https://www.fejar.org/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  FEJAR
+                </a>
+                <span>•</span>
+                <a href="https://www.jugadoresanonimos.org/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  Jugadores Anónimos
+                </a>
               </div>
             </div>
           </div>
