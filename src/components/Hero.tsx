@@ -10,7 +10,7 @@ const Hero = () => {
             <span className="text-sm font-semibold text-destructive">Solo para mayores de 18 años</span>
           </div>
           
-          <h1 className="mb-6 text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
+          <h1 className="mb-6 text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl text-white">
             Los Mejores{" "}
             <span className="bg-gradient-gold bg-clip-text text-transparent">
               Casinos Online
