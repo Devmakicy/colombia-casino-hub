@@ -18,6 +18,26 @@ const games = [
     title: "Blackjack",
     icon: "🃏",
     description: "El blackjack combina habilidad y suerte de forma perfecta. El objetivo es simple: acercarse a 21 sin pasarse. Pero la estrategia es profunda, con decisiones de pedir carta, plantarse, dividir o doblar. Es el juego de cartas favorito de millones de jugadores en todo el mundo."
+  },
+  {
+    title: "Poker",
+    icon: "♠️",
+    description: "El poker es un juego de estrategia y psicología. Desde Texas Hold'em hasta Omaha, cada variante ofrece desafíos únicos. Participa en torneos masivos o juegos rápidos, desarrolla tu estrategia y compite contra jugadores de todo el mundo en este emocionante juego de cartas."
+  },
+  {
+    title: "Baccarat",
+    icon: "💎",
+    description: "El baccarat es conocido como el juego de los altos apostadores. Con reglas simples pero elegantes, apuesta a la banca, al jugador o al empate. Este juego clásico de casino combina azar y tradición, ofreciendo una experiencia sofisticada y emocionante."
+  },
+  {
+    title: "Apuestas Deportivas",
+    icon: "⚽",
+    description: "Apuesta en tus deportes favoritos: fútbol, baloncesto, tenis y más. Disfruta de apuestas en vivo mientras sigues los partidos en tiempo real. Con cuotas competitivas y una amplia variedad de mercados, vive la emoción del deporte como nunca antes."
+  },
+  {
+    title: "Juegos de Mesa",
+    icon: "🎲",
+    description: "Explora una variedad de juegos de mesa clásicos como craps, sic bo y más. Cada juego ofrece reglas únicas y estrategias diferentes. Perfectos para jugadores que buscan algo más allá de los juegos tradicionales, con múltiples opciones de apuesta y gran entretenimiento."
   }
 ];
 
@@ -34,7 +54,7 @@ const GamesInfo = () => {
           </p>
         </div>
 
-        <div className="grid gap-8 md:grid-cols-2">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {games.map((game) => (
             <div 
               key={game.title}
