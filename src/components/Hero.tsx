@@ -1,6 +1,6 @@
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-dark py-20 md:py-32">
+    <section className="relative overflow-hidden bg-gradient-dark py-12 md:py-16">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(34,197,94,0.1),transparent_50%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_50%,rgba(250,204,21,0.1),transparent_50%)]" />
       
