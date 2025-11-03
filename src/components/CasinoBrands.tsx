@@ -1,10 +1,14 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { useEffect, useState } from "react";
+import yajuegoLogo from "@/assets/yajuego-logo.jpg";
+import bwinLogo from "@/assets/bwin-logo.jpg";
+import stakeLogo from "@/assets/stake-logo.jpg";
 
 const brands = [
   {
     name: "YaJuego",
+    logo: yajuegoLogo,
     description: "Bono de bienvenida exclusivo para nuevos jugadores",
     baseUrl: "https://sports.yajuego.co/Mobile/registration?btag=a_37b_4d_450540394&s1=promocode",
     features: ["Apuestas deportivas", "Casino en vivo", "Bonos diarios"],
@@ -12,6 +16,7 @@ const brands = [
   },
   {
     name: "BWIN",
+    logo: bwinLogo,
     description: "Marca reconocida mundialmente con gran variedad de juegos",
     baseUrl: "https://promo.bwin.co/es/promo/p/sports/bono-bienvenida?wm=5191311t",
     features: ["Casino premium", "Deportes en vivo", "Retiros rápidos"],
@@ -19,6 +24,7 @@ const brands = [
   },
   {
     name: "Stake",
+    logo: stakeLogo,
     description: "Plataforma innovadora con criptomonedas y bonos atractivos",
     baseUrl: "https://stake.com.co/es/bienvenida?c=KdmjpFod",
     features: ["Cripto friendly", "Slots exclusivos", "Cashback semanal"],
@@ -61,7 +67,13 @@ const CasinoBrands = () => {
               </div>
               
               <CardHeader>
-                <CardTitle className="text-2xl">{brand.name}</CardTitle>
+                <div className="mb-4 flex h-20 items-center justify-center">
+                  <img 
+                    src={brand.logo} 
+                    alt={brand.name}
+                    className="max-h-full w-auto object-contain"
+                  />
+                </div>
                 <CardDescription className="text-base">{brand.description}</CardDescription>
               </CardHeader>
 
