@@ -11,7 +11,7 @@ const Index = () => {
       <main>
         <Hero />
         <CasinoBrands className="mx-0 py-0" />
-        <GamesInfo />
+        <GamesInfo className="py-px" />
         <LicenseInfo />
         <FAQ />
       </main>
