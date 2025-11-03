@@ -35,7 +35,7 @@ const GamesInfo = () => {
   return <section className="py-12 md:py-16">
       <div className="container py-0 px-0 my-0">
         <div className="mb-12 text-center">
-          <h2 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl py-0">
+          <h2 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl py-0 my-0">
             Tipos de Juegos de Casino
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
