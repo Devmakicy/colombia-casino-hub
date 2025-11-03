@@ -5,21 +5,17 @@ import FAQ from "@/components/FAQ";
 import GamesInfo from "@/components/GamesInfo";
 import LicenseInfo from "@/components/LicenseInfo";
 import Footer from "@/components/Footer";
-
 const Index = () => {
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Header />
       <main>
         <Hero />
-        <CasinoBrands />
+        <CasinoBrands className="mx-0 py-0" />
         <GamesInfo />
         <LicenseInfo />
         <FAQ />
       </main>
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Index;

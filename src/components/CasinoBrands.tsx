@@ -4,37 +4,30 @@ import { useEffect, useState } from "react";
 import yajuegoLogo from "@/assets/yajuego-logo.jpg";
 import bwinLogo from "@/assets/bwin-logo.jpg";
 import stakeLogo from "@/assets/stake-logo.jpg";
-
-const brands = [
-  {
-    name: "YaJuego",
-    logo: yajuegoLogo,
-    description: "Bono de bienvenida exclusivo para nuevos jugadores",
-    baseUrl: "https://sports.yajuego.co/Mobile/registration?btag=a_37b_4d_450540394&s1=promocode",
-    features: ["Apuestas deportivas", "Casino en vivo", "Bonos diarios"],
-    rating: "4.8/5"
-  },
-  {
-    name: "BWIN",
-    logo: bwinLogo,
-    description: "Marca reconocida mundialmente con gran variedad de juegos",
-    baseUrl: "https://promo.bwin.co/es/promo/p/sports/bono-bienvenida?wm=5191311t",
-    features: ["Casino premium", "Deportes en vivo", "Retiros rápidos"],
-    rating: "4.7/5"
-  },
-  {
-    name: "Stake",
-    logo: stakeLogo,
-    description: "Plataforma innovadora con criptomonedas y bonos atractivos",
-    baseUrl: "https://stake.com.co/es/bienvenida?c=KdmjpFod",
-    features: ["Cripto friendly", "Slots exclusivos", "Cashback semanal"],
-    rating: "4.9/5"
-  }
-];
-
+const brands = [{
+  name: "YaJuego",
+  logo: yajuegoLogo,
+  description: "Bono de bienvenida exclusivo para nuevos jugadores",
+  baseUrl: "https://sports.yajuego.co/Mobile/registration?btag=a_37b_4d_450540394&s1=promocode",
+  features: ["Apuestas deportivas", "Casino en vivo", "Bonos diarios"],
+  rating: "4.8/5"
+}, {
+  name: "BWIN",
+  logo: bwinLogo,
+  description: "Marca reconocida mundialmente con gran variedad de juegos",
+  baseUrl: "https://promo.bwin.co/es/promo/p/sports/bono-bienvenida?wm=5191311t",
+  features: ["Casino premium", "Deportes en vivo", "Retiros rápidos"],
+  rating: "4.7/5"
+}, {
+  name: "Stake",
+  logo: stakeLogo,
+  description: "Plataforma innovadora con criptomonedas y bonos atractivos",
+  baseUrl: "https://stake.com.co/es/bienvenida?c=KdmjpFod",
+  features: ["Cripto friendly", "Slots exclusivos", "Cashback semanal"],
+  rating: "4.9/5"
+}];
 const CasinoBrands = () => {
   const [gclidParam, setGclidParam] = useState("");
-
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const gclid = params.get('gclid');
@@ -42,14 +35,11 @@ const CasinoBrands = () => {
       setGclidParam(`&gclid=${encodeURIComponent(gclid)}`);
     }
   }, []);
-
   const getAffiliateUrl = (baseUrl: string) => {
     return `${baseUrl}${gclidParam}`;
   };
-
-  return (
-    <section className="py-12 md:py-16">
-      <div className="container">
+  return <section className="py-12 md:py-16">
+      <div className="container py-0 my-0 px-0">
         <div className="mb-12 text-center">
           <h2 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl">
             Top 3 Casinos en Colombia
@@ -60,19 +50,14 @@ const CasinoBrands = () => {
         </div>
 
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {brands.map((brand, index) => (
-            <Card key={brand.name} className="relative overflow-hidden border-2 hover:border-primary transition-all duration-300 hover:shadow-lg">
+          {brands.map((brand, index) => <Card key={brand.name} className="relative overflow-hidden border-2 hover:border-primary transition-all duration-300 hover:shadow-lg">
               <div className="absolute right-4 top-4 rounded-full bg-gradient-gold px-3 py-1">
                 <span className="text-xs font-bold text-background">#{index + 1}</span>
               </div>
               
               <CardHeader>
                 <div className="mb-4 flex h-20 items-center justify-center">
-                  <img 
-                    src={brand.logo} 
-                    alt={brand.name}
-                    className="max-h-full w-auto object-contain"
-                  />
+                  <img src={brand.logo} alt={brand.name} className="max-h-full w-auto object-contain" />
                 </div>
                 <CardDescription className="text-base">{brand.description}</CardDescription>
               </CardHeader>
@@ -86,34 +71,23 @@ const CasinoBrands = () => {
                 </div>
 
                 <ul className="space-y-2">
-                  {brand.features.map((feature) => (
-                    <li key={feature} className="flex items-center gap-2 text-sm">
+                  {brand.features.map(feature => <li key={feature} className="flex items-center gap-2 text-sm">
                       <svg className="h-4 w-4 text-success" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
                         <path d="M5 13l4 4L19 7"></path>
                       </svg>
                       {feature}
-                    </li>
-                  ))}
+                    </li>)}
                 </ul>
               </CardContent>
 
               <CardFooter>
-                <Button 
-                  asChild 
-                  className="w-full bg-gradient-green hover:opacity-90 transition-opacity"
-                  size="lg"
-                >
-                  <a 
-                    href={getAffiliateUrl(brand.baseUrl)} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                  >
+                <Button asChild className="w-full bg-gradient-green hover:opacity-90 transition-opacity" size="lg">
+                  <a href={getAffiliateUrl(brand.baseUrl)} target="_blank" rel="noopener noreferrer">
                     Jugar Ahora
                   </a>
                 </Button>
               </CardFooter>
-            </Card>
-          ))}
+            </Card>)}
         </div>
 
         <div className="mt-8 text-center">
@@ -122,8 +96,6 @@ const CasinoBrands = () => {
           </p>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default CasinoBrands;
