@@ -90,10 +90,8 @@ const CasinoBrands = () => {
             </Card>)}
         </div>
 
-        <div className="mt-8 text-center">
-          <p className="text-sm text-muted-foreground">
-            * Aplican términos y condiciones. Juega de forma responsable.
-          </p>
+        <div className="mt-8 text-center my-0">
+          
         </div>
       </div>
     </section>;
