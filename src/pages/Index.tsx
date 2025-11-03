@@ -10,8 +10,8 @@ const Index = () => {
       <Header />
       <main>
         <Hero />
-        <CasinoBrands className="mx-0 py-0 rounded-sm" />
-        <GamesInfo className="py-px my-[3px]" />
+        <CasinoBrands className="mx-0 py-0" />
+        <GamesInfo />
         <LicenseInfo />
         <FAQ />
       </main>
